@@ -1,10 +1,10 @@
-# 🛒 Product Management App
+# Product Management App
 
 React-based Product Management Application featuring CRUD operations, Axios API integration, JSON Server backend, and React Router navigation.
 
 ---
 
-## 🚀 Features
+## Features
 
 ✅ View All Products
 
@@ -24,7 +24,7 @@ React-based Product Management Application featuring CRUD operations, Axios API 
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 | Technology | Usage |
 |------------|--------|
@@ -37,7 +37,7 @@ React-based Product Management Application featuring CRUD operations, Axios API 
 
 ---
 
-## 📂 Project Structure
+## Project Structure
 
 ```bash
 src/
@@ -60,7 +60,7 @@ README.md
 
 ---
 
-## ⚙️ Installation
+## Installation
 
 ### Clone Repository
 
@@ -94,7 +94,7 @@ npx json-server --watch db.json --port 3000
 
 ---
 
-## 📸 Functionalities
+## Functionalities
 
 ### Add Product
 
@@ -119,7 +119,7 @@ Displays all products fetched from JSON Server.
 
 ---
 
-## 🎯 Learning Outcomes
+## Learning Outcomes
 
 Through this project I learned:
 
@@ -133,7 +133,7 @@ Through this project I learned:
 
 ---
 
-## 👩‍💻 Author
+## Author
 
 **Sejal Adle**
 
