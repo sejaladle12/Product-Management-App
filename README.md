@@ -1,16 +1,148 @@
-# React + Vite
+# 🛒 Product Management App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+React-based Product Management Application featuring CRUD operations, Axios API integration, JSON Server backend, and React Router navigation.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 🚀 Features
 
-## React Compiler
+✅ View All Products
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+✅ Add New Product
 
-## Expanding the ESLint configuration
+✅ Update Existing Product
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+✅ Delete Product
+
+✅ Client Side Routing with React Router
+
+✅ API Integration using Axios
+
+✅ JSON Server as Mock Backend
+
+✅ Responsive UI with Bootstrap
+
+---
+
+## 🛠️ Tech Stack
+
+| Technology | Usage |
+|------------|--------|
+| React.js | Frontend Development |
+| Axios | API Requests |
+| React Router | Navigation |
+| JSON Server | Mock Backend |
+| Bootstrap | UI Styling |
+| JavaScript | Logic & Functionality |
+
+---
+
+## 📂 Project Structure
+
+```bash
+src/
+│
+├── components/
+│   ├── AddProducts.jsx
+│   ├── DeleteProducts.jsx
+│   ├── UpdateProducts.jsx
+│   └── Navbar.jsx
+│
+├── App.jsx
+├── App.css
+└── main.jsx
+
+db.json
+package.json
+vite.config.js
+README.md
+```
+
+---
+
+## ⚙️ Installation
+
+### Clone Repository
+
+```bash
+git clone https://github.com/sejaladle12/Product-Management-App.git
+```
+
+### Move Into Project
+
+```bash
+cd Product-Management-App
+```
+
+### Install Dependencies
+
+```bash
+npm install
+```
+
+### Start React App
+
+```bash
+npm run dev
+```
+
+### Start JSON Server
+
+```bash
+npx json-server --watch db.json --port 3000
+```
+
+---
+
+## 📸 Functionalities
+
+### Add Product
+
+Users can add new products with:
+
+- Title
+- Price
+- Category
+- Stock
+
+### Update Product
+
+Users can update product details.
+
+### Delete Product
+
+Users can permanently remove products.
+
+### View Products
+
+Displays all products fetched from JSON Server.
+
+---
+
+## 🎯 Learning Outcomes
+
+Through this project I learned:
+
+- React Components
+- React Hooks (useState, useEffect)
+- API Integration using Axios
+- CRUD Operations
+- React Router
+- State Management
+- JSON Server Setup
+
+---
+
+## 👩‍💻 Author
+
+**Sejal Adle**
+
+GitHub:
+https://github.com/sejaladle12
+
+LinkedIn:
+https://www.linkedin.com/in/sejal-adle-020b703b1/
+
+---
+
+⭐ If you found this project useful, don't forget to star the repository.
